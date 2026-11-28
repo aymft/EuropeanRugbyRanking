@@ -15,8 +15,22 @@
   },
   {
     "rank": 2,
+    "previous_rank": 3,
+    "rank_change": 1,
+    "club_id": "union-bordeaux-begles",
+    "team": "Union Bordeaux-Bègles",
+    "model_name": "Union Bordeaux Bègles",
+    "points": 1736,
+    "previous_points": 1721,
+    "points_change": 15,
+    "logo": "assets/img/clubs/union-bordeaux-begles.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 3,
     "previous_rank": 2,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "leinster",
     "team": "Leinster Rugby",
     "model_name": "Leinster",
@@ -28,37 +42,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 3,
-    "previous_rank": 3,
-    "rank_change": 0,
-    "club_id": "union-bordeaux-begles",
-    "team": "Union Bordeaux-Bègles",
-    "model_name": "Union Bordeaux Bègles",
-    "points": 1721,
-    "previous_points": 1721,
-    "points_change": 0,
-    "logo": "assets/img/clubs/union-bordeaux-begles.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
     "rank": 4,
-    "previous_rank": 4,
-    "rank_change": 0,
-    "club_id": "montpellier-herault-rugby",
-    "team": "Montpellier Hérault Rugby",
-    "model_name": "Montpellier Hérault Rugby",
-    "points": 1704,
-    "previous_points": 1704,
-    "points_change": 0,
-    "logo": "assets/img/clubs/montpellier-herault-rugby.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 5,
     "previous_rank": 5,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "northampton-saints",
     "team": "Northampton Saints",
     "model_name": "Northampton Saints",
@@ -68,6 +54,20 @@
     "logo": "assets/img/clubs/northampton-saints.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 5,
+    "previous_rank": 4,
+    "rank_change": -1,
+    "club_id": "montpellier-herault-rugby",
+    "team": "Montpellier Hérault Rugby",
+    "model_name": "Montpellier Hérault Rugby",
+    "points": 1689,
+    "previous_points": 1704,
+    "points_change": -15,
+    "logo": "assets/img/clubs/montpellier-herault-rugby.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 6,
@@ -127,22 +127,8 @@
   },
   {
     "rank": 10,
-    "previous_rank": 10,
-    "rank_change": 0,
-    "club_id": "section-paloise",
-    "team": "Section Paloise",
-    "model_name": "Section Paloise",
-    "points": 1608,
-    "previous_points": 1608,
-    "points_change": 0,
-    "logo": "assets/img/clubs/section-paloise.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 11,
     "previous_rank": 11,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "stormers",
     "team": "Stormers",
     "model_name": "Stormers",
@@ -154,15 +140,29 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
+    "rank": 11,
+    "previous_rank": 10,
+    "rank_change": -1,
+    "club_id": "section-paloise",
+    "team": "Section Paloise",
+    "model_name": "Section Paloise",
+    "points": 1594,
+    "previous_points": 1608,
+    "points_change": -14,
+    "logo": "assets/img/clubs/section-paloise.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
     "rank": 12,
     "previous_rank": 12,
     "rank_change": 0,
     "club_id": "stade-rochelais",
     "team": "Stade Rochelais",
     "model_name": "Stade Rochelais",
-    "points": 1580,
+    "points": 1584,
     "previous_points": 1580,
-    "points_change": 0,
+    "points_change": 4,
     "logo": "assets/img/clubs/stade-rochelais.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
@@ -183,22 +183,8 @@
   },
   {
     "rank": 14,
-    "previous_rank": 14,
-    "rank_change": 0,
-    "club_id": "stade-francais-paris",
-    "team": "Stade Français Paris",
-    "model_name": "Stade Français Paris",
-    "points": 1544,
-    "previous_points": 1544,
-    "points_change": 0,
-    "logo": "assets/img/clubs/stade-francais-paris.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 15,
     "previous_rank": 15,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "the-sharks",
     "team": "Sharks",
     "model_name": "The Sharks",
@@ -210,9 +196,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 16,
+    "rank": 15,
     "previous_rank": 16,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "saracens",
     "team": "Saracens",
     "model_name": "Saracens",
@@ -224,9 +210,37 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
+    "rank": 16,
+    "previous_rank": 14,
+    "rank_change": -2,
+    "club_id": "stade-francais-paris",
+    "team": "Stade Français Paris",
+    "model_name": "Stade Français Paris",
+    "points": 1533,
+    "previous_points": 1544,
+    "points_change": -11,
+    "logo": "assets/img/clubs/stade-francais-paris.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
     "rank": 17,
+    "previous_rank": 19,
+    "rank_change": 2,
+    "club_id": "racing-metro-92",
+    "team": "Racing 92",
+    "model_name": "Racing Métro 92",
+    "points": 1530,
+    "previous_points": 1516,
+    "points_change": 14,
+    "logo": "assets/img/clubs/racing-metro-92.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 18,
     "previous_rank": 17,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "exeter-chiefs",
     "team": "Exeter Chiefs",
     "model_name": "Exeter Chiefs",
@@ -238,9 +252,9 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
-    "rank": 18,
+    "rank": 19,
     "previous_rank": 18,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "bristol-bears",
     "team": "Bristol Bears",
     "model_name": "Bristol Bears",
@@ -250,20 +264,6 @@
     "logo": "assets/img/clubs/bristol-bears.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
-  },
-  {
-    "rank": 19,
-    "previous_rank": 19,
-    "rank_change": 0,
-    "club_id": "racing-metro-92",
-    "team": "Racing 92",
-    "model_name": "Racing Métro 92",
-    "points": 1516,
-    "previous_points": 1516,
-    "points_change": 0,
-    "logo": "assets/img/clubs/racing-metro-92.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 20,
@@ -323,8 +323,22 @@
   },
   {
     "rank": 24,
+    "previous_rank": 26,
+    "rank_change": 2,
+    "club_id": "aviron-bayonnais",
+    "team": "Aviron Bayonnais",
+    "model_name": "Aviron Bayonnais",
+    "points": 1482,
+    "previous_points": 1467,
+    "points_change": 15,
+    "logo": "assets/img/clubs/aviron-bayonnais.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 25,
     "previous_rank": 24,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "ulster",
     "team": "Ulster Rugby",
     "model_name": "Ulster",
@@ -336,9 +350,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 25,
+    "rank": 26,
     "previous_rank": 25,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "asm-clermont-auvergne",
     "team": "ASM Clermont",
     "model_name": "ASM Clermont Auvergne",
@@ -350,37 +364,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 26,
-    "previous_rank": 26,
-    "rank_change": 0,
-    "club_id": "aviron-bayonnais",
-    "team": "Aviron Bayonnais",
-    "model_name": "Aviron Bayonnais",
-    "points": 1467,
-    "previous_points": 1467,
-    "points_change": 0,
-    "logo": "assets/img/clubs/aviron-bayonnais.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
     "rank": 27,
-    "previous_rank": 27,
-    "rank_change": 0,
-    "club_id": "castres-olympique",
-    "team": "Castres Olympique",
-    "model_name": "Castres Olympique",
-    "points": 1465,
-    "previous_points": 1465,
-    "points_change": 0,
-    "logo": "assets/img/clubs/castres-olympique.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 28,
     "previous_rank": 28,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "lyon-ou",
     "team": "LOU Rugby",
     "model_name": "Lyon OU",
@@ -392,9 +378,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 29,
+    "rank": 28,
     "previous_rank": 29,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "cardiff-rugby",
     "team": "Cardiff Rugby",
     "model_name": "Cardiff Rugby",
@@ -406,9 +392,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 30,
+    "rank": 29,
     "previous_rank": 30,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "edinburgh",
     "team": "Edinburgh Rugby",
     "model_name": "Edinburgh",
@@ -420,9 +406,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 31,
+    "rank": 30,
     "previous_rank": 31,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "sale-sharks",
     "team": "Sale Sharks",
     "model_name": "Sale Sharks",
@@ -432,6 +418,20 @@
     "logo": "assets/img/clubs/sale-sharks.svg",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 31,
+    "previous_rank": 27,
+    "rank_change": -4,
+    "club_id": "castres-olympique",
+    "team": "Castres Olympique",
+    "model_name": "Castres Olympique",
+    "points": 1450,
+    "previous_points": 1465,
+    "points_change": -15,
+    "logo": "assets/img/clubs/castres-olympique.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 32,
@@ -496,9 +496,9 @@
     "club_id": "usa-perpignan",
     "team": "USA Perpignan",
     "model_name": "USA Perpignan",
-    "points": 1343,
+    "points": 1339,
     "previous_points": 1343,
-    "points_change": 0,
+    "points_change": -4,
     "logo": "assets/img/clubs/usa-perpignan.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
@@ -552,9 +552,9 @@
     "club_id": "rc-vannes",
     "team": "RC Vannes",
     "model_name": "RC Vannes",
-    "points": 1175,
+    "points": 1186,
     "previous_points": 1175,
-    "points_change": 0,
+    "points_change": 11,
     "logo": "assets/img/clubs/rc-vannes.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
