@@ -6,9 +6,9 @@
     "club_id": "stade-toulousain",
     "team": "Stade Toulousain",
     "model_name": "Stade Toulousain",
-    "points": 1759,
+    "points": 1739,
     "previous_points": 1759,
-    "points_change": 0,
+    "points_change": -20,
     "logo": "assets/img/clubs/stade-toulousain.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
@@ -323,8 +323,22 @@
   },
   {
     "rank": 24,
+    "previous_rank": 28,
+    "rank_change": 4,
+    "club_id": "lyon-ou",
+    "team": "LOU Rugby",
+    "model_name": "Lyon OU",
+    "points": 1485,
+    "previous_points": 1465,
+    "points_change": 20,
+    "logo": "assets/img/clubs/lyon-ou.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 25,
     "previous_rank": 26,
-    "rank_change": 2,
+    "rank_change": 1,
     "club_id": "aviron-bayonnais",
     "team": "Aviron Bayonnais",
     "model_name": "Aviron Bayonnais",
@@ -336,9 +350,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 25,
+    "rank": 26,
     "previous_rank": 24,
-    "rank_change": -1,
+    "rank_change": -2,
     "club_id": "ulster",
     "team": "Ulster Rugby",
     "model_name": "Ulster",
@@ -350,9 +364,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "previous_rank": 25,
-    "rank_change": -1,
+    "rank_change": -2,
     "club_id": "asm-clermont-auvergne",
     "team": "ASM Clermont",
     "model_name": "ASM Clermont Auvergne",
@@ -360,20 +374,6 @@
     "previous_points": 1479,
     "points_change": 0,
     "logo": "assets/img/clubs/asm-clermont-auvergne.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 27,
-    "previous_rank": 28,
-    "rank_change": 1,
-    "club_id": "lyon-ou",
-    "team": "LOU Rugby",
-    "model_name": "Lyon OU",
-    "points": 1465,
-    "previous_points": 1465,
-    "points_change": 0,
-    "logo": "assets/img/clubs/lyon-ou.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
   },

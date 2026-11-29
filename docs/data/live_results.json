@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:03:13+00:00",
+  "generated_at": "2026-11-29T01:57:50+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -109,8 +109,8 @@
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11886",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J10",
           "kickoff_utc": "2026-11-28T20:03:04+00:00",
           "kickoff_display": "28/11 21h00",
@@ -121,8 +121,8 @@
           "away_club_id": "stade-toulousain",
           "home_team": "LOU Rugby",
           "away_team": "Stade Toulousain",
-          "home_score": 21,
-          "away_score": 10
+          "home_score": 35,
+          "away_score": 22
         },
         {
           "competition": "TOP14",

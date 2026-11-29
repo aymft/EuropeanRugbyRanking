@@ -1,5 +1,5 @@
 rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,points_change,logo,league,league_logo
-1,1,0,stade-toulousain,Stade Toulousain,Stade Toulousain,1759,1759,0,assets/img/clubs/stade-toulousain.png,TOP14,assets/img/competitions/top14.png
+1,1,0,stade-toulousain,Stade Toulousain,Stade Toulousain,1739,1759,-20,assets/img/clubs/stade-toulousain.png,TOP14,assets/img/competitions/top14.png
 2,3,1,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1736,1721,15,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
 3,2,-1,leinster,Leinster Rugby,Leinster,1731,1731,0,assets/img/clubs/leinster.png,URC,assets/img/competitions/urc.svg
 4,5,1,northampton-saints,Northampton Saints,Northampton Saints,1693,1693,0,assets/img/clubs/northampton-saints.png,PREMIERSHIP,assets/img/competitions/premiership.png
@@ -22,10 +22,10 @@ rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,po
 21,21,0,gloucester,Gloucester Rugby,Gloucester,1510,1510,0,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
 22,22,0,harlequins,Harlequins,Harlequins,1491,1491,0,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
 23,23,0,connacht,Connacht Rugby,Connacht,1486,1486,0,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
-24,26,2,aviron-bayonnais,Aviron Bayonnais,Aviron Bayonnais,1482,1467,15,assets/img/clubs/aviron-bayonnais.png,TOP14,assets/img/competitions/top14.png
-25,24,-1,ulster,Ulster Rugby,Ulster,1480,1480,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
-26,25,-1,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1479,1479,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
-27,28,1,lyon-ou,LOU Rugby,Lyon OU,1465,1465,0,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
+24,28,4,lyon-ou,LOU Rugby,Lyon OU,1485,1465,20,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
+25,26,1,aviron-bayonnais,Aviron Bayonnais,Aviron Bayonnais,1482,1467,15,assets/img/clubs/aviron-bayonnais.png,TOP14,assets/img/competitions/top14.png
+26,24,-2,ulster,Ulster Rugby,Ulster,1480,1480,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
+27,25,-2,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1479,1479,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
 28,29,1,cardiff-rugby,Cardiff Rugby,Cardiff Rugby,1453,1453,0,assets/img/clubs/cardiff-rugby.png,URC,assets/img/competitions/urc.svg
 29,30,1,edinburgh,Edinburgh Rugby,Edinburgh,1452,1452,0,assets/img/clubs/edinburgh.svg,URC,assets/img/competitions/urc.svg
 30,31,1,sale-sharks,Sale Sharks,Sale Sharks,1451,1451,0,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
