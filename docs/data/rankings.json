@@ -174,9 +174,9 @@
     "club_id": "rc-toulonnais",
     "team": "RC Toulon",
     "model_name": "RC Toulonnais",
-    "points": 1568,
+    "points": 1548,
     "previous_points": 1568,
-    "points_change": 0,
+    "points_change": -20,
     "logo": "assets/img/clubs/rc-toulonnais.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
@@ -295,8 +295,22 @@
   },
   {
     "rank": 22,
+    "previous_rank": 25,
+    "rank_change": 3,
+    "club_id": "asm-clermont-auvergne",
+    "team": "ASM Clermont",
+    "model_name": "ASM Clermont Auvergne",
+    "points": 1499,
+    "previous_points": 1479,
+    "points_change": 20,
+    "logo": "assets/img/clubs/asm-clermont-auvergne.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 23,
     "previous_rank": 22,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "harlequins",
     "team": "Harlequins",
     "model_name": "Harlequins",
@@ -308,9 +322,9 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "previous_rank": 23,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "connacht",
     "team": "Connacht Rugby",
     "model_name": "Connacht",
@@ -322,9 +336,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 24,
+    "rank": 25,
     "previous_rank": 28,
-    "rank_change": 4,
+    "rank_change": 3,
     "club_id": "lyon-ou",
     "team": "LOU Rugby",
     "model_name": "Lyon OU",
@@ -336,9 +350,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 25,
+    "rank": 26,
     "previous_rank": 26,
-    "rank_change": 1,
+    "rank_change": 0,
     "club_id": "aviron-bayonnais",
     "team": "Aviron Bayonnais",
     "model_name": "Aviron Bayonnais",
@@ -350,9 +364,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 26,
+    "rank": 27,
     "previous_rank": 24,
-    "rank_change": -2,
+    "rank_change": -3,
     "club_id": "ulster",
     "team": "Ulster Rugby",
     "model_name": "Ulster",
@@ -362,20 +376,6 @@
     "logo": "assets/img/clubs/ulster.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
-  },
-  {
-    "rank": 27,
-    "previous_rank": 25,
-    "rank_change": -2,
-    "club_id": "asm-clermont-auvergne",
-    "team": "ASM Clermont",
-    "model_name": "ASM Clermont Auvergne",
-    "points": 1479,
-    "previous_points": 1479,
-    "points_change": 0,
-    "logo": "assets/img/clubs/asm-clermont-auvergne.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 28,
