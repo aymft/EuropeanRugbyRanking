@@ -189,3 +189,6 @@ lnr_top14,TOP14,j10,11888,racing-metro-92,section-paloise,Racing Métro 92,Secti
 lnr_top14,TOP14,j10,11885,stade-rochelais,usa-perpignan,Stade Rochelais,USA Perpignan,Stade Rochelais,USA Perpignan,home,34,23,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j10/11885-la-rochelle-perpignan
 lnr_top14,TOP14,j10,11886,lyon-ou,stade-toulousain,Lyon OU,Stade Toulousain,LOU Rugby,Stade Toulousain,home,35,22,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j10/11886-lyon-toulouse
 lnr_top14,TOP14,j10,11884,asm-clermont-auvergne,rc-toulonnais,ASM Clermont Auvergne,RC Toulonnais,ASM Clermont,RC Toulon,home,40,14,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j10/11884-clermont-toulon
+urc_graphql,URC,urc_weekend_2026-12-04,292624,ospreys,leinster,Ospreys,Leinster,Ospreys,Leinster Rugby,home,7,45,finished,
+urc_graphql,URC,urc_weekend_2026-12-04,292625,edinburgh,dragons,Edinburgh,Dragons,Edinburgh Rugby,Dragons RFC,home,26,21,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294933,bath-rugby,bristol-bears,Bath Rugby,Bristol Bears,Bath Rugby,Bristol Bears,home,26,38,finished,

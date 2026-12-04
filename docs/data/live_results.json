@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:43:41+00:00",
+  "generated_at": "2026-12-04T23:06:45+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -154,8 +154,8 @@
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292624",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-04T19:45:00+00:00",
           "kickoff_display": "",
@@ -166,15 +166,15 @@
           "away_club_id": "leinster",
           "home_team": "Ospreys",
           "away_team": "Leinster Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 7,
+          "away_score": 45
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292625",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-04T19:45:00+00:00",
           "kickoff_display": "",
@@ -185,8 +185,8 @@
           "away_club_id": "dragons",
           "home_team": "Edinburgh Rugby",
           "away_team": "Dragons RFC",
-          "home_score": null,
-          "away_score": null
+          "home_score": 26,
+          "away_score": 21
         },
         {
           "competition": "URC",
@@ -313,20 +313,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294933",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-04T19:45:00+00:00",
           "kickoff_display": "",
-          "minute": 0,
+          "minute": 80,
           "venue": "The Rec",
           "match_url": "",
           "home_club_id": "bath-rugby",
           "away_club_id": "bristol-bears",
           "home_team": "Bath Rugby",
           "away_team": "Bristol Bears",
-          "home_score": null,
-          "away_score": null
+          "home_score": 26,
+          "away_score": 38
         },
         {
           "competition": "PREMIERSHIP",
