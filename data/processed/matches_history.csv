@@ -192,3 +192,15 @@ lnr_top14,TOP14,j10,11884,asm-clermont-auvergne,rc-toulonnais,ASM Clermont Auver
 urc_graphql,URC,urc_weekend_2026-12-04,292624,ospreys,leinster,Ospreys,Leinster,Ospreys,Leinster Rugby,home,7,45,finished,
 urc_graphql,URC,urc_weekend_2026-12-04,292625,edinburgh,dragons,Edinburgh,Dragons,Edinburgh Rugby,Dragons RFC,home,26,21,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294933,bath-rugby,bristol-bears,Bath Rugby,Bristol Bears,Bath Rugby,Bristol Bears,home,26,38,finished,
+lnr_top14,TOP14,j11,11895,stade-toulousain,racing-metro-92,Stade Toulousain,Racing Métro 92,Stade Toulousain,Racing 92,home,29,12,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11895-toulouse-racing-92
+lnr_top14,TOP14,j11,11890,rc-vannes,aviron-bayonnais,RC Vannes,Aviron Bayonnais,RC Vannes,Aviron Bayonnais,home,38,22,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11890-vannes-bayonne
+lnr_top14,TOP14,j11,11892,montpellier-herault-rugby,stade-rochelais,Montpellier Hérault Rugby,Stade Rochelais,Montpellier Hérault Rugby,Stade Rochelais,home,45,25,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11892-montpellier-la-rochelle
+lnr_top14,TOP14,j11,11889,usa-perpignan,asm-clermont-auvergne,USA Perpignan,ASM Clermont Auvergne,USA Perpignan,ASM Clermont,home,16,17,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11889-perpignan-clermont
+lnr_top14,TOP14,j11,11891,castres-olympique,lyon-ou,Castres Olympique,Lyon OU,Castres Olympique,LOU Rugby,home,18,20,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11891-castres-lyon
+urc_graphql,URC,urc_weekend_2026-12-05,292626,lions,bulls,Lions,Bulls,Lions,Bulls,home,39,30,finished,
+urc_graphql,URC,urc_weekend_2026-12-05,292627,the-sharks,stormers,The Sharks,Stormers,Sharks,Stormers,home,38,24,finished,
+urc_graphql,URC,urc_weekend_2026-12-05,292628,cardiff-rugby,ulster,Cardiff Rugby,Ulster,Cardiff Rugby,Ulster Rugby,home,21,31,finished,
+urc_graphql,URC,urc_weekend_2026-12-05,292629,scarlets,connacht,Scarlets,Connacht,Scarlets,Connacht Rugby,home,24,34,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294935,gloucester,newcastle-red-bulls,Gloucester,Newcastle Red Bulls,Gloucester Rugby,Newcastle Red Bulls,home,53,21,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294936,harlequins,leicester-tigers,Harlequins,Leicester Tigers,Harlequins,Leicester Tigers,home,28,32,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294934,saracens,northampton-saints,Saracens,Northampton Saints,Saracens,Northampton Saints,home,31,28,finished,
