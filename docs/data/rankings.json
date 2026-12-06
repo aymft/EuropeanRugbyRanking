@@ -230,9 +230,9 @@
     "club_id": "exeter-chiefs",
     "team": "Exeter Chiefs",
     "model_name": "Exeter Chiefs",
-    "points": 1529,
+    "points": 1528,
     "previous_points": 1529,
-    "points_change": 0,
+    "points_change": -1,
     "logo": "assets/img/clubs/exeter-chiefs.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
@@ -393,8 +393,22 @@
   },
   {
     "rank": 29,
+    "previous_rank": 30,
+    "rank_change": 1,
+    "club_id": "sale-sharks",
+    "team": "Sale Sharks",
+    "model_name": "Sale Sharks",
+    "points": 1452,
+    "previous_points": 1451,
+    "points_change": 1,
+    "logo": "assets/img/clubs/sale-sharks.svg",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 30,
     "previous_rank": 26,
-    "rank_change": -3,
+    "rank_change": -4,
     "club_id": "aviron-bayonnais",
     "team": "Aviron Bayonnais",
     "model_name": "Aviron Bayonnais",
@@ -404,20 +418,6 @@
     "logo": "assets/img/clubs/aviron-bayonnais.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 30,
-    "previous_rank": 30,
-    "rank_change": 0,
-    "club_id": "sale-sharks",
-    "team": "Sale Sharks",
-    "model_name": "Sale Sharks",
-    "points": 1451,
-    "previous_points": 1451,
-    "points_change": 0,
-    "logo": "assets/img/clubs/sale-sharks.svg",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
   },
   {
     "rank": 31,

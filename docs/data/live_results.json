@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:30:03+00:00",
+  "generated_at": "2026-12-06T18:54:19+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -389,20 +389,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294937",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-06T15:00:00+00:00",
           "kickoff_display": "",
-          "minute": 0,
+          "minute": 80,
           "venue": "CorpAcq Stadium",
           "match_url": "",
           "home_club_id": "sale-sharks",
           "away_club_id": "exeter-chiefs",
           "home_team": "Sale Sharks",
           "away_team": "Exeter Chiefs",
-          "home_score": null,
-          "away_score": null
+          "home_score": 31,
+          "away_score": 31
         }
       ],
       "error": ""
