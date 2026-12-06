@@ -204,3 +204,6 @@ urc_graphql,URC,urc_weekend_2026-12-05,292629,scarlets,connacht,Scarlets,Connach
 premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294935,gloucester,newcastle-red-bulls,Gloucester,Newcastle Red Bulls,Gloucester Rugby,Newcastle Red Bulls,home,53,21,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294936,harlequins,leicester-tigers,Harlequins,Leicester Tigers,Harlequins,Leicester Tigers,home,28,32,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_6,294934,saracens,northampton-saints,Saracens,Northampton Saints,Saracens,Northampton Saints,home,31,28,finished,
+lnr_top14,TOP14,j11,11893,section-paloise,stade-francais-paris,Section Paloise,Stade Français Paris,Section Paloise,Stade Français Paris,home,45,9,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j11/11893-pau-paris
+urc_graphql,URC,urc_weekend_2026-12-05,292630,glasgow,benetton,Glasgow,Benetton,Glasgow Warriors,Benetton Rugby,home,10,10,finished,
+urc_graphql,URC,urc_weekend_2026-12-05,292631,zebre,munster,Zebre,Munster,Zebre Parma,Munster Rugby,home,5,26,finished,

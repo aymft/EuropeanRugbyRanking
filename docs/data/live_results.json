@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:23:56+00:00",
+  "generated_at": "2026-12-06T02:30:03+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -109,8 +109,8 @@
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11893",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J11",
           "kickoff_utc": "2026-12-05T20:01:25+00:00",
           "kickoff_display": "05/12 21h00",
@@ -121,7 +121,7 @@
           "away_club_id": "stade-francais-paris",
           "home_team": "Section Paloise",
           "away_team": "Stade Français Paris",
-          "home_score": 22,
+          "home_score": 45,
           "away_score": 9
         },
         {
@@ -268,8 +268,8 @@
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292630",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-05T19:45:00+00:00",
           "kickoff_display": "",
@@ -280,15 +280,15 @@
           "away_club_id": "benetton",
           "home_team": "Glasgow Warriors",
           "away_team": "Benetton Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 10,
+          "away_score": 10
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292631",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "6",
           "kickoff_utc": "2026-12-05T19:45:00+00:00",
           "kickoff_display": "",
@@ -299,8 +299,8 @@
           "away_club_id": "munster",
           "home_team": "Zebre Parma",
           "away_team": "Munster Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 5,
+          "away_score": 26
         }
       ],
       "error": ""
