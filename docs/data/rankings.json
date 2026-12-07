@@ -34,9 +34,9 @@
     "club_id": "union-bordeaux-begles",
     "team": "Union Bordeaux-Bègles",
     "model_name": "Union Bordeaux Bègles",
-    "points": 1736,
+    "points": 1719,
     "previous_points": 1736,
-    "points_change": 0,
+    "points_change": -17,
     "logo": "assets/img/clubs/union-bordeaux-begles.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
@@ -169,8 +169,22 @@
   },
   {
     "rank": 13,
+    "previous_rank": 13,
+    "rank_change": 0,
+    "club_id": "rc-toulonnais",
+    "team": "RC Toulon",
+    "model_name": "RC Toulonnais",
+    "points": 1565,
+    "previous_points": 1548,
+    "points_change": 17,
+    "logo": "assets/img/clubs/rc-toulonnais.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 14,
     "previous_rank": 15,
-    "rank_change": 2,
+    "rank_change": 1,
     "club_id": "saracens",
     "team": "Saracens",
     "model_name": "Saracens",
@@ -182,9 +196,9 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
-    "rank": 14,
+    "rank": 15,
     "previous_rank": 14,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "the-sharks",
     "team": "Sharks",
     "model_name": "The Sharks",
@@ -194,20 +208,6 @@
     "logo": "assets/img/clubs/the-sharks.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
-  },
-  {
-    "rank": 15,
-    "previous_rank": 13,
-    "rank_change": -2,
-    "club_id": "rc-toulonnais",
-    "team": "RC Toulon",
-    "model_name": "RC Toulonnais",
-    "points": 1548,
-    "previous_points": 1548,
-    "points_change": 0,
-    "logo": "assets/img/clubs/rc-toulonnais.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 16,
