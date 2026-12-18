@@ -118,9 +118,9 @@
     "club_id": "bath-rugby",
     "team": "Bath Rugby",
     "model_name": "Bath Rugby",
-    "points": 1617,
+    "points": 1621,
     "previous_points": 1617,
-    "points_change": 0,
+    "points_change": 4,
     "logo": "assets/img/clubs/bath-rugby.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
@@ -197,8 +197,22 @@
   },
   {
     "rank": 15,
+    "previous_rank": 16,
+    "rank_change": 1,
+    "club_id": "munster",
+    "team": "Munster Rugby",
+    "model_name": "Munster",
+    "points": 1544,
+    "previous_points": 1539,
+    "points_change": 5,
+    "logo": "assets/img/clubs/munster.png",
+    "league": "URC",
+    "league_logo": "assets/img/competitions/urc.svg"
+  },
+  {
+    "rank": 16,
     "previous_rank": 15,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "racing-metro-92",
     "team": "Racing 92",
     "model_name": "Racing Métro 92",
@@ -208,20 +222,6 @@
     "logo": "assets/img/clubs/racing-metro-92.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 16,
-    "previous_rank": 16,
-    "rank_change": 0,
-    "club_id": "munster",
-    "team": "Munster Rugby",
-    "model_name": "Munster",
-    "points": 1539,
-    "previous_points": 1539,
-    "points_change": 0,
-    "logo": "assets/img/clubs/munster.png",
-    "league": "URC",
-    "league_logo": "assets/img/competitions/urc.svg"
   },
   {
     "rank": 17,
@@ -253,8 +253,22 @@
   },
   {
     "rank": 19,
+    "previous_rank": 22,
+    "rank_change": 3,
+    "club_id": "ulster",
+    "team": "Ulster Rugby",
+    "model_name": "Ulster",
+    "points": 1515,
+    "previous_points": 1505,
+    "points_change": 10,
+    "logo": "assets/img/clubs/ulster.png",
+    "league": "URC",
+    "league_logo": "assets/img/competitions/urc.svg"
+  },
+  {
+    "rank": 20,
     "previous_rank": 19,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "connacht",
     "team": "Connacht Rugby",
     "model_name": "Connacht",
@@ -266,9 +280,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 20,
+    "rank": 21,
     "previous_rank": 20,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "stade-francais-paris",
     "team": "Stade Français Paris",
     "model_name": "Stade Français Paris",
@@ -280,9 +294,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 21,
+    "rank": 22,
     "previous_rank": 21,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "exeter-chiefs",
     "team": "Exeter Chiefs",
     "model_name": "Exeter Chiefs",
@@ -292,20 +306,6 @@
     "logo": "assets/img/clubs/exeter-chiefs.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
-  },
-  {
-    "rank": 22,
-    "previous_rank": 22,
-    "rank_change": 0,
-    "club_id": "ulster",
-    "team": "Ulster Rugby",
-    "model_name": "Ulster",
-    "points": 1505,
-    "previous_points": 1505,
-    "points_change": 0,
-    "logo": "assets/img/clubs/ulster.png",
-    "league": "URC",
-    "league_logo": "assets/img/competitions/urc.svg"
   },
   {
     "rank": 23,
@@ -468,9 +468,9 @@
     "club_id": "ospreys",
     "team": "Ospreys",
     "model_name": "Ospreys",
-    "points": 1378,
+    "points": 1368,
     "previous_points": 1378,
-    "points_change": 0,
+    "points_change": -10,
     "logo": "assets/img/clubs/ospreys.svg",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
@@ -496,9 +496,9 @@
     "club_id": "scarlets",
     "team": "Scarlets",
     "model_name": "Scarlets",
-    "points": 1339,
+    "points": 1334,
     "previous_points": 1339,
-    "points_change": 0,
+    "points_change": -5,
     "logo": "assets/img/clubs/scarlets.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
@@ -566,9 +566,9 @@
     "club_id": "newcastle-red-bulls",
     "team": "Newcastle Red Bulls",
     "model_name": "Newcastle Red Bulls",
-    "points": 1186,
+    "points": 1182,
     "previous_points": 1186,
-    "points_change": 0,
+    "points_change": -4,
     "logo": "assets/img/clubs/newcastle-red-bulls.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"

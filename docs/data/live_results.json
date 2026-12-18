@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:44:42+00:00",
+  "generated_at": "2026-12-18T23:55:50+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -154,8 +154,8 @@
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292632",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-18T19:45:00+00:00",
           "kickoff_display": "",
@@ -166,15 +166,15 @@
           "away_club_id": "ospreys",
           "home_team": "Ulster Rugby",
           "away_team": "Ospreys",
-          "home_score": null,
-          "away_score": null
+          "home_score": 50,
+          "away_score": 14
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292633",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-18T19:45:00+00:00",
           "kickoff_display": "",
@@ -185,8 +185,8 @@
           "away_club_id": "scarlets",
           "home_team": "Munster Rugby",
           "away_team": "Scarlets",
-          "home_score": null,
-          "away_score": null
+          "home_score": 10,
+          "away_score": 0
         },
         {
           "competition": "URC",
@@ -313,20 +313,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294938",
-          "status": "first half",
-          "raw_status": "first half",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-18T19:45:00+00:00",
           "kickoff_display": "",
-          "minute": 40,
+          "minute": 80,
           "venue": "Kingston Park",
           "match_url": "",
           "home_club_id": "newcastle-red-bulls",
           "away_club_id": "bath-rugby",
           "home_team": "Newcastle Red Bulls",
           "away_team": "Bath Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 17,
+          "away_score": 77
         },
         {
           "competition": "PREMIERSHIP",
