@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:06:35+00:00",
+  "generated_at": "2026-12-19T22:02:45+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -109,10 +109,10 @@
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11901",
-          "status": "scheduled",
-          "raw_status": "not-started",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J12",
-          "kickoff_utc": "2026-12-19T20:00:00+00:00",
+          "kickoff_utc": "2026-12-19T20:04:29+00:00",
           "kickoff_display": "19/12 21h00",
           "minute": null,
           "venue": "",
@@ -121,8 +121,8 @@
           "away_club_id": "stade-toulousain",
           "home_team": "Stade Français Paris",
           "away_team": "Stade Toulousain",
-          "home_score": null,
-          "away_score": null
+          "home_score": 32,
+          "away_score": 28
         },
         {
           "competition": "TOP14",
@@ -249,8 +249,8 @@
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292638",
-          "status": "in-play",
-          "raw_status": "in-play",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-19T17:30:00+00:00",
           "kickoff_display": "",
@@ -261,15 +261,15 @@
           "away_club_id": "glasgow",
           "home_team": "Leinster Rugby",
           "away_team": "Glasgow Warriors",
-          "home_score": null,
-          "away_score": null
+          "home_score": 39,
+          "away_score": 14
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292637",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-19T19:05:00+00:00",
           "kickoff_display": "",
@@ -280,15 +280,15 @@
           "away_club_id": "bulls",
           "home_team": "Sharks",
           "away_team": "Bulls",
-          "home_score": null,
-          "away_score": null
+          "home_score": 14,
+          "away_score": 23
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292639",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-19T19:45:00+00:00",
           "kickoff_display": "",
@@ -299,8 +299,8 @@
           "away_club_id": "edinburgh",
           "home_team": "Connacht Rugby",
           "away_team": "Edinburgh Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 31,
+          "away_score": 28
         }
       ],
       "error": ""
@@ -370,20 +370,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294941",
-          "status": "second half",
-          "raw_status": "second half",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-19T17:30:00+00:00",
           "kickoff_display": "",
-          "minute": 68,
+          "minute": 80,
           "venue": "DPD Stadium at Franklin's Gardens",
           "match_url": "",
           "home_club_id": "northampton-saints",
           "away_club_id": "exeter-chiefs",
           "home_team": "Northampton Saints",
           "away_team": "Exeter Chiefs",
-          "home_score": null,
-          "away_score": null
+          "home_score": 19,
+          "away_score": 19
         },
         {
           "competition": "PREMIERSHIP",
