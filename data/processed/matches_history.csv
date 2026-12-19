@@ -233,3 +233,13 @@ epcr_rugbyviz,CHAMPIONS_CUP,champions_cup_round_2,293339,racing-metro-92,glouces
 urc_graphql,URC,urc_weekend_2026-12-18,292632,ulster,ospreys,Ulster,Ospreys,Ulster Rugby,Ospreys,home,50,14,finished,
 urc_graphql,URC,urc_weekend_2026-12-18,292633,munster,scarlets,Munster,Scarlets,Munster Rugby,Scarlets,home,10,0,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_7,294938,newcastle-red-bulls,bath-rugby,Newcastle Red Bulls,Bath Rugby,Newcastle Red Bulls,Bath Rugby,home,17,77,finished,
+lnr_top14,TOP14,j12,11900,lyon-ou,rc-toulonnais,Lyon OU,RC Toulonnais,LOU Rugby,RC Toulon,home,28,15,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j12/11900-lyon-toulon
+lnr_top14,TOP14,j12,11898,asm-clermont-auvergne,montpellier-herault-rugby,ASM Clermont Auvergne,Montpellier Hérault Rugby,ASM Clermont,Montpellier Hérault Rugby,home,20,16,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j12/11898-clermont-montpellier
+lnr_top14,TOP14,j12,11902,racing-metro-92,rc-vannes,Racing Métro 92,RC Vannes,Racing 92,RC Vannes,home,44,34,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j12/11902-racing-92-vannes
+lnr_top14,TOP14,j12,11899,stade-rochelais,castres-olympique,Stade Rochelais,Castres Olympique,Stade Rochelais,Castres Olympique,home,12,25,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j12/11899-la-rochelle-castres
+lnr_top14,TOP14,j12,11896,aviron-bayonnais,usa-perpignan,Aviron Bayonnais,USA Perpignan,Aviron Bayonnais,USA Perpignan,home,68,27,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j12/11896-bayonne-perpignan
+urc_graphql,URC,urc_weekend_2026-12-19,292634,zebre,benetton,Zebre,Benetton,Zebre Parma,Benetton Rugby,home,17,21,finished,
+urc_graphql,URC,urc_weekend_2026-12-19,292635,stormers,lions,Stormers,Lions,Stormers,Lions,home,57,15,finished,
+urc_graphql,URC,urc_weekend_2026-12-19,292636,cardiff-rugby,dragons,Cardiff Rugby,Dragons,Cardiff Rugby,Dragons RFC,home,26,15,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_7,294939,gloucester,saracens,Gloucester,Saracens,Gloucester Rugby,Saracens,home,24,37,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_7,294940,leicester-tigers,sale-sharks,Leicester Tigers,Sale Sharks,Leicester Tigers,Sale Sharks,home,24,31,finished,
