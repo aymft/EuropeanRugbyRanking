@@ -239,8 +239,22 @@
   },
   {
     "rank": 18,
+    "previous_rank": 18,
+    "rank_change": 0,
+    "club_id": "bristol-bears",
+    "team": "Bristol Bears",
+    "model_name": "Bristol Bears",
+    "points": 1532,
+    "previous_points": 1524,
+    "points_change": 8,
+    "logo": "assets/img/clubs/bristol-bears.png",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 19,
     "previous_rank": 20,
-    "rank_change": 2,
+    "rank_change": 1,
     "club_id": "stade-francais-paris",
     "team": "Stade Français Paris",
     "model_name": "Stade Français Paris",
@@ -250,20 +264,6 @@
     "logo": "assets/img/clubs/stade-francais-paris.png",
     "league": "TOP14",
     "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 19,
-    "previous_rank": 18,
-    "rank_change": -1,
-    "club_id": "bristol-bears",
-    "team": "Bristol Bears",
-    "model_name": "Bristol Bears",
-    "points": 1524,
-    "previous_points": 1524,
-    "points_change": 0,
-    "logo": "assets/img/clubs/bristol-bears.png",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
   },
   {
     "rank": 20,
@@ -365,22 +365,8 @@
   },
   {
     "rank": 27,
-    "previous_rank": 27,
-    "rank_change": 0,
-    "club_id": "harlequins",
-    "team": "Harlequins",
-    "model_name": "Harlequins",
-    "points": 1463,
-    "previous_points": 1463,
-    "points_change": 0,
-    "logo": "assets/img/clubs/harlequins.png",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
-  },
-  {
-    "rank": 28,
     "previous_rank": 29,
-    "rank_change": 1,
+    "rank_change": 2,
     "club_id": "benetton",
     "team": "Benetton Rugby",
     "model_name": "Benetton",
@@ -390,6 +376,20 @@
     "logo": "assets/img/clubs/benetton.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
+  },
+  {
+    "rank": 28,
+    "previous_rank": 27,
+    "rank_change": -1,
+    "club_id": "harlequins",
+    "team": "Harlequins",
+    "model_name": "Harlequins",
+    "points": 1455,
+    "previous_points": 1463,
+    "points_change": -8,
+    "logo": "assets/img/clubs/harlequins.png",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
   },
   {
     "rank": 29,

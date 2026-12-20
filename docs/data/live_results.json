@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:09:44+00:00",
+  "generated_at": "2026-12-20T20:00:52+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -389,20 +389,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294942",
-          "status": "second half",
-          "raw_status": "second half",
+          "status": "finished",
+          "raw_status": "result",
           "round": "7",
           "kickoff_utc": "2026-12-20T15:00:00+00:00",
           "kickoff_display": "",
-          "minute": 45,
+          "minute": 84,
           "venue": "Ashton Gate",
           "match_url": "",
           "home_club_id": "bristol-bears",
           "away_club_id": "harlequins",
           "home_team": "Bristol Bears",
           "away_team": "Harlequins",
-          "home_score": null,
-          "away_score": null
+          "home_score": 27,
+          "away_score": 15
         }
       ],
       "error": ""
