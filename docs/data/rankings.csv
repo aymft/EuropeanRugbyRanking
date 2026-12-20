@@ -1,15 +1,15 @@
 rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,points_change,logo,league,league_logo
 1,1,0,stade-toulousain,Stade Toulousain,Stade Toulousain,1737,1756,-19,assets/img/clubs/stade-toulousain.png,TOP14,assets/img/competitions/top14.png
-2,2,0,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1727,1727,0,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
-3,3,0,leinster,Leinster Rugby,Leinster,1725,1711,14,assets/img/clubs/leinster.png,URC,assets/img/competitions/urc.svg
+2,3,1,leinster,Leinster Rugby,Leinster,1725,1711,14,assets/img/clubs/leinster.png,URC,assets/img/competitions/urc.svg
+3,2,-1,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1699,1727,-28,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
 4,5,1,northampton-saints,Northampton Saints,Northampton Saints,1681,1688,-7,assets/img/clubs/northampton-saints.png,PREMIERSHIP,assets/img/competitions/premiership.png
 5,4,-1,glasgow,Glasgow Warriors,Glasgow,1676,1690,-14,assets/img/clubs/glasgow.png,URC,assets/img/competitions/urc.svg
 6,7,1,bulls,Bulls,Bulls,1676,1665,11,assets/img/clubs/bulls.png,URC,assets/img/competitions/urc.svg
 7,6,-1,montpellier-herault-rugby,Montpellier Hérault Rugby,Montpellier Hérault Rugby,1662,1679,-17,assets/img/clubs/montpellier-herault-rugby.png,TOP14,assets/img/competitions/top14.png
 8,8,0,leicester-tigers,Leicester Tigers,Leicester Tigers,1631,1651,-20,assets/img/clubs/leicester-tigers.png,PREMIERSHIP,assets/img/competitions/premiership.png
 9,9,0,bath-rugby,Bath Rugby,Bath Rugby,1621,1617,4,assets/img/clubs/bath-rugby.png,PREMIERSHIP,assets/img/competitions/premiership.png
-10,12,2,stormers,Stormers,Stormers,1594,1585,9,assets/img/clubs/stormers.svg,URC,assets/img/competitions/urc.svg
-11,11,0,section-paloise,Section Paloise,Section Paloise,1591,1591,0,assets/img/clubs/section-paloise.png,TOP14,assets/img/competitions/top14.png
+10,11,1,section-paloise,Section Paloise,Section Paloise,1619,1591,28,assets/img/clubs/section-paloise.png,TOP14,assets/img/competitions/top14.png
+11,12,1,stormers,Stormers,Stormers,1594,1585,9,assets/img/clubs/stormers.svg,URC,assets/img/competitions/urc.svg
 12,10,-2,stade-rochelais,Stade Rochelais,Stade Rochelais,1571,1591,-20,assets/img/clubs/stade-rochelais.png,TOP14,assets/img/competitions/top14.png
 13,13,0,rc-toulonnais,RC Toulon,RC Toulonnais,1554,1568,-14,assets/img/clubs/rc-toulonnais.png,TOP14,assets/img/competitions/top14.png
 14,17,3,saracens,Saracens,Saracens,1547,1534,13,assets/img/clubs/saracens.svg,PREMIERSHIP,assets/img/competitions/premiership.png

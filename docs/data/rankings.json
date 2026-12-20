@@ -15,22 +15,8 @@
   },
   {
     "rank": 2,
-    "previous_rank": 2,
-    "rank_change": 0,
-    "club_id": "union-bordeaux-begles",
-    "team": "Union Bordeaux-Bègles",
-    "model_name": "Union Bordeaux Bègles",
-    "points": 1727,
-    "previous_points": 1727,
-    "points_change": 0,
-    "logo": "assets/img/clubs/union-bordeaux-begles.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 3,
     "previous_rank": 3,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "leinster",
     "team": "Leinster Rugby",
     "model_name": "Leinster",
@@ -40,6 +26,20 @@
     "logo": "assets/img/clubs/leinster.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
+  },
+  {
+    "rank": 3,
+    "previous_rank": 2,
+    "rank_change": -1,
+    "club_id": "union-bordeaux-begles",
+    "team": "Union Bordeaux-Bègles",
+    "model_name": "Union Bordeaux Bègles",
+    "points": 1699,
+    "previous_points": 1727,
+    "points_change": -28,
+    "logo": "assets/img/clubs/union-bordeaux-begles.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 4,
@@ -127,8 +127,22 @@
   },
   {
     "rank": 10,
+    "previous_rank": 11,
+    "rank_change": 1,
+    "club_id": "section-paloise",
+    "team": "Section Paloise",
+    "model_name": "Section Paloise",
+    "points": 1619,
+    "previous_points": 1591,
+    "points_change": 28,
+    "logo": "assets/img/clubs/section-paloise.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 11,
     "previous_rank": 12,
-    "rank_change": 2,
+    "rank_change": 1,
     "club_id": "stormers",
     "team": "Stormers",
     "model_name": "Stormers",
@@ -138,20 +152,6 @@
     "logo": "assets/img/clubs/stormers.svg",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
-  },
-  {
-    "rank": 11,
-    "previous_rank": 11,
-    "rank_change": 0,
-    "club_id": "section-paloise",
-    "team": "Section Paloise",
-    "model_name": "Section Paloise",
-    "points": 1591,
-    "previous_points": 1591,
-    "points_change": 0,
-    "logo": "assets/img/clubs/section-paloise.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 12,
