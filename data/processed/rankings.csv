@@ -16,28 +16,28 @@ rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,po
 15,15,0,the-sharks,Sharks,The Sharks,1547,1547,0,assets/img/clubs/the-sharks.png,URC,assets/img/competitions/urc.svg
 16,16,0,racing-metro-92,Racing 92,Racing Métro 92,1544,1544,0,assets/img/clubs/racing-metro-92.png,TOP14,assets/img/competitions/top14.png
 17,17,0,munster,Munster Rugby,Munster,1544,1544,0,assets/img/clubs/munster.png,URC,assets/img/competitions/urc.svg
-18,18,0,bristol-bears,Bristol Bears,Bristol Bears,1532,1532,0,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
+18,18,0,bristol-bears,Bristol Bears,Bristol Bears,1535,1532,3,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
 19,19,0,stade-francais-paris,Stade Français Paris,Stade Français Paris,1529,1529,0,assets/img/clubs/stade-francais-paris.png,TOP14,assets/img/competitions/top14.png
 20,20,0,connacht,Connacht Rugby,Connacht,1523,1523,0,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
 21,21,0,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1518,1518,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
 22,22,0,exeter-chiefs,Exeter Chiefs,Exeter Chiefs,1516,1516,0,assets/img/clubs/exeter-chiefs.png,PREMIERSHIP,assets/img/competitions/premiership.png
 23,23,0,ulster,Ulster Rugby,Ulster,1515,1515,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
-24,24,0,sale-sharks,Sale Sharks,Sale Sharks,1498,1498,0,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
+24,26,2,gloucester,Gloucester Rugby,Gloucester,1497,1482,15,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
 25,25,0,lyon-ou,LOU Rugby,Lyon OU,1489,1489,0,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
-26,26,0,gloucester,Gloucester Rugby,Gloucester,1482,1482,0,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
+26,24,-2,sale-sharks,Sale Sharks,Sale Sharks,1483,1498,-15,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
 27,27,0,benetton,Benetton Rugby,Benetton,1456,1456,0,assets/img/clubs/benetton.png,URC,assets/img/competitions/urc.svg
 28,28,0,harlequins,Harlequins,Harlequins,1455,1455,0,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
 29,29,0,aviron-bayonnais,Aviron Bayonnais,Aviron Bayonnais,1452,1452,0,assets/img/clubs/aviron-bayonnais.png,TOP14,assets/img/competitions/top14.png
 30,30,0,lions,Lions,Lions,1444,1444,0,assets/img/clubs/lions.png,URC,assets/img/competitions/urc.svg
-31,31,0,cardiff-rugby,Cardiff Rugby,Cardiff Rugby,1435,1435,0,assets/img/clubs/cardiff-rugby.png,URC,assets/img/competitions/urc.svg
-32,32,0,castres-olympique,Castres Olympique,Castres Olympique,1434,1434,0,assets/img/clubs/castres-olympique.png,TOP14,assets/img/competitions/top14.png
-33,33,0,edinburgh,Edinburgh Rugby,Edinburgh,1427,1427,0,assets/img/clubs/edinburgh.svg,URC,assets/img/competitions/urc.svg
-34,34,0,ospreys,Ospreys,Ospreys,1368,1368,0,assets/img/clubs/ospreys.svg,URC,assets/img/competitions/urc.svg
-35,35,0,scarlets,Scarlets,Scarlets,1334,1334,0,assets/img/clubs/scarlets.png,URC,assets/img/competitions/urc.svg
-36,36,0,usa-perpignan,USA Perpignan,USA Perpignan,1329,1329,0,assets/img/clubs/usa-perpignan.png,TOP14,assets/img/competitions/top14.png
-37,37,0,dragons,Dragons RFC,Dragons,1277,1277,0,assets/img/clubs/dragons.png,URC,assets/img/competitions/urc.svg
+31,32,1,castres-olympique,Castres Olympique,Castres Olympique,1434,1434,0,assets/img/clubs/castres-olympique.png,TOP14,assets/img/competitions/top14.png
+32,33,1,edinburgh,Edinburgh Rugby,Edinburgh,1427,1427,0,assets/img/clubs/edinburgh.svg,URC,assets/img/competitions/urc.svg
+33,31,-2,cardiff-rugby,Cardiff Rugby,Cardiff Rugby,1419,1435,-16,assets/img/clubs/cardiff-rugby.png,URC,assets/img/competitions/urc.svg
+34,34,0,ospreys,Ospreys,Ospreys,1382,1368,14,assets/img/clubs/ospreys.svg,URC,assets/img/competitions/urc.svg
+35,36,1,usa-perpignan,USA Perpignan,USA Perpignan,1329,1329,0,assets/img/clubs/usa-perpignan.png,TOP14,assets/img/competitions/top14.png
+36,35,-1,scarlets,Scarlets,Scarlets,1320,1334,-14,assets/img/clubs/scarlets.png,URC,assets/img/competitions/urc.svg
+37,37,0,dragons,Dragons RFC,Dragons,1293,1277,16,assets/img/clubs/dragons.png,URC,assets/img/competitions/urc.svg
 38,38,0,rc-vannes,RC Vannes,RC Vannes,1235,1235,0,assets/img/clubs/rc-vannes.png,TOP14,assets/img/competitions/top14.png
 39,39,0,cheetahs,Cheetahs,Cheetahs,1218,1218,0,assets/img/clubs/cheetahs.png,INVITED,assets/img/competitions/invited.svg
 40,40,0,black-lion,Black Lion,Black Lion,1191,1191,0,assets/img/clubs/black-lion.svg,INVITED,assets/img/competitions/invited.svg
-41,41,0,newcastle-red-bulls,Newcastle Red Bulls,Newcastle Red Bulls,1182,1182,0,assets/img/clubs/newcastle-red-bulls.png,PREMIERSHIP,assets/img/competitions/premiership.png
+41,41,0,newcastle-red-bulls,Newcastle Red Bulls,Newcastle Red Bulls,1179,1182,-3,assets/img/clubs/newcastle-red-bulls.png,PREMIERSHIP,assets/img/competitions/premiership.png
 42,42,0,zebre,Zebre Parma,Zebre,1152,1152,0,assets/img/clubs/zebre.svg,URC,assets/img/competitions/urc.svg
