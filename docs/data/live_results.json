@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:59:55+00:00",
+  "generated_at": "2026-12-27T20:30:47+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -33,8 +33,8 @@
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11905",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J13",
           "kickoff_utc": "2026-12-27T15:00:20+00:00",
           "kickoff_display": "27/12 16h00",
@@ -45,15 +45,15 @@
           "away_club_id": "union-bordeaux-begles",
           "home_team": "Castres Olympique",
           "away_team": "Union Bordeaux-Bègles",
-          "home_score": 10,
-          "away_score": 31
+          "home_score": 17,
+          "away_score": 45
         },
         {
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11903",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J13",
           "kickoff_utc": "2026-12-27T15:00:36+00:00",
           "kickoff_display": "27/12 16h00",
@@ -64,15 +64,15 @@
           "away_club_id": "lyon-ou",
           "home_team": "USA Perpignan",
           "away_team": "LOU Rugby",
-          "home_score": 8,
-          "away_score": 0
+          "home_score": 17,
+          "away_score": 15
         },
         {
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11906",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J13",
           "kickoff_utc": "2026-12-27T15:02:05+00:00",
           "kickoff_display": "27/12 16h00",
@@ -83,15 +83,15 @@
           "away_club_id": "aviron-bayonnais",
           "home_team": "Montpellier Hérault Rugby",
           "away_team": "Aviron Bayonnais",
-          "home_score": 8,
-          "away_score": 10
+          "home_score": 27,
+          "away_score": 13
         },
         {
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11904",
-          "status": "live",
-          "raw_status": "live",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J13",
           "kickoff_utc": "2026-12-27T15:02:33+00:00",
           "kickoff_display": "27/12 16h00",
@@ -102,17 +102,17 @@
           "away_club_id": "stade-rochelais",
           "home_team": "RC Vannes",
           "away_team": "Stade Rochelais",
-          "home_score": 12,
-          "away_score": 13
+          "home_score": 32,
+          "away_score": 30
         },
         {
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11908",
-          "status": "scheduled",
-          "raw_status": "not-started",
+          "status": "finished",
+          "raw_status": "finished",
           "round": "J13",
-          "kickoff_utc": "2026-12-27T17:05:00+00:00",
+          "kickoff_utc": "2026-12-27T17:06:18+00:00",
           "kickoff_display": "27/12 18h05",
           "minute": null,
           "venue": "",
@@ -121,17 +121,17 @@
           "away_club_id": "stade-francais-paris",
           "home_team": "Racing 92",
           "away_team": "Stade Français Paris",
-          "home_score": null,
-          "away_score": null
+          "home_score": 37,
+          "away_score": 39
         },
         {
           "competition": "TOP14",
           "source": "lnr_top14",
           "id": "11909",
-          "status": "scheduled",
-          "raw_status": "not-started",
+          "status": "live",
+          "raw_status": "live",
           "round": "J13",
-          "kickoff_utc": "2026-12-27T20:05:00+00:00",
+          "kickoff_utc": "2026-12-27T20:08:13+00:00",
           "kickoff_display": "27/12 21h05",
           "minute": null,
           "venue": "",
@@ -140,8 +140,8 @@
           "away_club_id": "rc-toulonnais",
           "home_team": "Stade Toulousain",
           "away_team": "RC Toulon",
-          "home_score": null,
-          "away_score": null
+          "home_score": 0,
+          "away_score": 0
         }
       ],
       "error": ""
@@ -211,8 +211,8 @@
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292643",
-          "status": "in-play",
-          "raw_status": "in-play",
+          "status": "finished",
+          "raw_status": "result",
           "round": "8",
           "kickoff_utc": "2026-12-27T15:00:00+00:00",
           "kickoff_display": "",
@@ -223,15 +223,15 @@
           "away_club_id": "glasgow",
           "home_team": "Edinburgh Rugby",
           "away_team": "Glasgow Warriors",
-          "home_score": null,
-          "away_score": null
+          "home_score": 17,
+          "away_score": 22
         },
         {
           "competition": "URC",
           "source": "urc_graphql",
           "id": "292644",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "8",
           "kickoff_utc": "2026-12-27T17:30:00+00:00",
           "kickoff_display": "",
@@ -242,8 +242,8 @@
           "away_club_id": "connacht",
           "home_team": "Ulster Rugby",
           "away_team": "Connacht Rugby",
-          "home_score": null,
-          "away_score": null
+          "home_score": 34,
+          "away_score": 12
         },
         {
           "competition": "URC",
@@ -313,39 +313,39 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294946",
-          "status": "first half",
-          "raw_status": "first half",
+          "status": "finished",
+          "raw_status": "result",
           "round": "8",
           "kickoff_utc": "2026-12-27T15:05:00+00:00",
           "kickoff_display": "",
-          "minute": 40,
+          "minute": 80,
           "venue": "Sandy Park",
           "match_url": "",
           "home_club_id": "exeter-chiefs",
           "away_club_id": "saracens",
           "home_team": "Exeter Chiefs",
           "away_team": "Saracens",
-          "home_score": null,
-          "away_score": null
+          "home_score": 20,
+          "away_score": 19
         },
         {
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294943",
-          "status": "scheduled",
-          "raw_status": "fixture",
+          "status": "finished",
+          "raw_status": "result",
           "round": "8",
           "kickoff_utc": "2026-12-27T17:30:00+00:00",
           "kickoff_display": "",
-          "minute": 0,
+          "minute": 80,
           "venue": "The Rec",
           "match_url": "",
           "home_club_id": "bath-rugby",
           "away_club_id": "leicester-tigers",
           "home_team": "Bath Rugby",
           "away_team": "Leicester Tigers",
-          "home_score": null,
-          "away_score": null
+          "home_score": 12,
+          "away_score": 27
         }
       ],
       "error": ""
