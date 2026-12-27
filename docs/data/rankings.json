@@ -113,8 +113,22 @@
   },
   {
     "rank": 9,
+    "previous_rank": 10,
+    "rank_change": 1,
+    "club_id": "section-paloise",
+    "team": "Section Paloise",
+    "model_name": "Section Paloise",
+    "points": 1626,
+    "previous_points": 1619,
+    "points_change": 7,
+    "logo": "assets/img/clubs/section-paloise.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
+  },
+  {
+    "rank": 10,
     "previous_rank": 9,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "bath-rugby",
     "team": "Bath Rugby",
     "model_name": "Bath Rugby",
@@ -124,20 +138,6 @@
     "logo": "assets/img/clubs/bath-rugby.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"
-  },
-  {
-    "rank": 10,
-    "previous_rank": 10,
-    "rank_change": 0,
-    "club_id": "section-paloise",
-    "team": "Section Paloise",
-    "model_name": "Section Paloise",
-    "points": 1619,
-    "previous_points": 1619,
-    "points_change": 0,
-    "logo": "assets/img/clubs/section-paloise.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 11,
@@ -281,22 +281,8 @@
   },
   {
     "rank": 21,
-    "previous_rank": 21,
-    "rank_change": 0,
-    "club_id": "asm-clermont-auvergne",
-    "team": "ASM Clermont",
-    "model_name": "ASM Clermont Auvergne",
-    "points": 1518,
-    "previous_points": 1518,
-    "points_change": 0,
-    "logo": "assets/img/clubs/asm-clermont-auvergne.png",
-    "league": "TOP14",
-    "league_logo": "assets/img/competitions/top14.png"
-  },
-  {
-    "rank": 22,
     "previous_rank": 22,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "exeter-chiefs",
     "team": "Exeter Chiefs",
     "model_name": "Exeter Chiefs",
@@ -308,9 +294,9 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
-    "rank": 23,
+    "rank": 22,
     "previous_rank": 23,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "ulster",
     "team": "Ulster Rugby",
     "model_name": "Ulster",
@@ -320,6 +306,20 @@
     "logo": "assets/img/clubs/ulster.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
+  },
+  {
+    "rank": 23,
+    "previous_rank": 21,
+    "rank_change": -2,
+    "club_id": "asm-clermont-auvergne",
+    "team": "ASM Clermont",
+    "model_name": "ASM Clermont Auvergne",
+    "points": 1511,
+    "previous_points": 1518,
+    "points_change": -7,
+    "logo": "assets/img/clubs/asm-clermont-auvergne.png",
+    "league": "TOP14",
+    "league_logo": "assets/img/competitions/top14.png"
   },
   {
     "rank": 24,
@@ -370,9 +370,9 @@
     "club_id": "benetton",
     "team": "Benetton Rugby",
     "model_name": "Benetton",
-    "points": 1456,
+    "points": 1460,
     "previous_points": 1456,
-    "points_change": 0,
+    "points_change": 4,
     "logo": "assets/img/clubs/benetton.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
@@ -580,9 +580,9 @@
     "club_id": "zebre",
     "team": "Zebre Parma",
     "model_name": "Zebre",
-    "points": 1152,
+    "points": 1148,
     "previous_points": 1152,
-    "points_change": 0,
+    "points_change": -4,
     "logo": "assets/img/clubs/zebre.svg",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
