@@ -43,8 +43,22 @@
   },
   {
     "rank": 4,
+    "previous_rank": 4,
+    "rank_change": 0,
+    "club_id": "northampton-saints",
+    "team": "Northampton Saints",
+    "model_name": "Northampton Saints",
+    "points": 1688,
+    "previous_points": 1681,
+    "points_change": 7,
+    "logo": "assets/img/clubs/northampton-saints.png",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 5,
     "previous_rank": 5,
-    "rank_change": 1,
+    "rank_change": 0,
     "club_id": "glasgow",
     "team": "Glasgow Warriors",
     "model_name": "Glasgow",
@@ -54,20 +68,6 @@
     "logo": "assets/img/clubs/glasgow.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
-  },
-  {
-    "rank": 5,
-    "previous_rank": 4,
-    "rank_change": -1,
-    "club_id": "northampton-saints",
-    "team": "Northampton Saints",
-    "model_name": "Northampton Saints",
-    "points": 1681,
-    "previous_points": 1681,
-    "points_change": 0,
-    "logo": "assets/img/clubs/northampton-saints.png",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
   },
   {
     "rank": 6,
@@ -384,9 +384,9 @@
     "club_id": "harlequins",
     "team": "Harlequins",
     "model_name": "Harlequins",
-    "points": 1455,
+    "points": 1448,
     "previous_points": 1455,
-    "points_change": 0,
+    "points_change": -7,
     "logo": "assets/img/clubs/harlequins.png",
     "league": "PREMIERSHIP",
     "league_logo": "assets/img/competitions/premiership.png"

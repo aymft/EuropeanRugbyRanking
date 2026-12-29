@@ -2,8 +2,8 @@ rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,po
 1,1,0,stade-toulousain,Stade Toulousain,Stade Toulousain,1744,1737,7,assets/img/clubs/stade-toulousain.png,TOP14,assets/img/competitions/top14.png
 2,3,1,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1708,1699,9,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
 3,2,-1,leinster,Leinster Rugby,Leinster,1700,1725,-25,assets/img/clubs/leinster.png,URC,assets/img/competitions/urc.svg
-4,5,1,glasgow,Glasgow Warriors,Glasgow,1682,1676,6,assets/img/clubs/glasgow.png,URC,assets/img/competitions/urc.svg
-5,4,-1,northampton-saints,Northampton Saints,Northampton Saints,1681,1681,0,assets/img/clubs/northampton-saints.png,PREMIERSHIP,assets/img/competitions/premiership.png
+4,4,0,northampton-saints,Northampton Saints,Northampton Saints,1688,1681,7,assets/img/clubs/northampton-saints.png,PREMIERSHIP,assets/img/competitions/premiership.png
+5,5,0,glasgow,Glasgow Warriors,Glasgow,1682,1676,6,assets/img/clubs/glasgow.png,URC,assets/img/competitions/urc.svg
 6,6,0,bulls,Bulls,Bulls,1676,1676,0,assets/img/clubs/bulls.png,URC,assets/img/competitions/urc.svg
 7,7,0,montpellier-herault-rugby,Montpellier Hérault Rugby,Montpellier Hérault Rugby,1666,1662,4,assets/img/clubs/montpellier-herault-rugby.png,TOP14,assets/img/competitions/top14.png
 8,8,0,leicester-tigers,Leicester Tigers,Leicester Tigers,1645,1631,14,assets/img/clubs/leicester-tigers.png,PREMIERSHIP,assets/img/competitions/premiership.png
@@ -26,7 +26,7 @@ rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,po
 25,24,-1,sale-sharks,Sale Sharks,Sale Sharks,1483,1498,-15,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
 26,25,-1,lyon-ou,LOU Rugby,Lyon OU,1473,1489,-16,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
 27,27,0,benetton,Benetton Rugby,Benetton,1460,1456,4,assets/img/clubs/benetton.png,URC,assets/img/competitions/urc.svg
-28,28,0,harlequins,Harlequins,Harlequins,1455,1455,0,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
+28,28,0,harlequins,Harlequins,Harlequins,1448,1455,-7,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
 29,29,0,aviron-bayonnais,Aviron Bayonnais,Aviron Bayonnais,1448,1452,-4,assets/img/clubs/aviron-bayonnais.png,TOP14,assets/img/competitions/top14.png
 30,30,0,lions,Lions,Lions,1444,1444,0,assets/img/clubs/lions.png,URC,assets/img/competitions/urc.svg
 31,32,1,castres-olympique,Castres Olympique,Castres Olympique,1425,1434,-9,assets/img/clubs/castres-olympique.png,TOP14,assets/img/competitions/top14.png
