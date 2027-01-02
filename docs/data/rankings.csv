@@ -1,43 +1,43 @@
 rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,points_change,logo,league,league_logo
 1,1,0,stade-toulousain,Stade Toulousain,Stade Toulousain,1744,1744,0,assets/img/clubs/stade-toulousain.png,TOP14,assets/img/competitions/top14.png
-2,2,0,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1708,1708,0,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
+2,2,0,union-bordeaux-begles,Union Bordeaux-Bègles,Union Bordeaux Bègles,1710,1708,2,assets/img/clubs/union-bordeaux-begles.png,TOP14,assets/img/competitions/top14.png
 3,3,0,leinster,Leinster Rugby,Leinster,1700,1700,0,assets/img/clubs/leinster.png,URC,assets/img/competitions/urc.svg
 4,4,0,northampton-saints,Northampton Saints,Northampton Saints,1688,1688,0,assets/img/clubs/northampton-saints.png,PREMIERSHIP,assets/img/competitions/premiership.png
-5,5,0,glasgow,Glasgow Warriors,Glasgow,1682,1682,0,assets/img/clubs/glasgow.png,URC,assets/img/competitions/urc.svg
+5,5,0,glasgow,Glasgow Warriors,Glasgow,1684,1682,2,assets/img/clubs/glasgow.png,URC,assets/img/competitions/urc.svg
 6,6,0,bulls,Bulls,Bulls,1676,1676,0,assets/img/clubs/bulls.png,URC,assets/img/competitions/urc.svg
 7,7,0,montpellier-herault-rugby,Montpellier Hérault Rugby,Montpellier Hérault Rugby,1666,1666,0,assets/img/clubs/montpellier-herault-rugby.png,TOP14,assets/img/competitions/top14.png
-8,8,0,leicester-tigers,Leicester Tigers,Leicester Tigers,1645,1645,0,assets/img/clubs/leicester-tigers.png,PREMIERSHIP,assets/img/competitions/premiership.png
-9,9,0,section-paloise,Section Paloise,Section Paloise,1626,1626,0,assets/img/clubs/section-paloise.png,TOP14,assets/img/competitions/top14.png
-10,10,0,bath-rugby,Bath Rugby,Bath Rugby,1607,1607,0,assets/img/clubs/bath-rugby.png,PREMIERSHIP,assets/img/competitions/premiership.png
+8,8,0,leicester-tigers,Leicester Tigers,Leicester Tigers,1652,1645,7,assets/img/clubs/leicester-tigers.png,PREMIERSHIP,assets/img/competitions/premiership.png
+9,9,0,section-paloise,Section Paloise,Section Paloise,1613,1626,-13,assets/img/clubs/section-paloise.png,TOP14,assets/img/competitions/top14.png
+10,10,0,bath-rugby,Bath Rugby,Bath Rugby,1594,1607,-13,assets/img/clubs/bath-rugby.png,PREMIERSHIP,assets/img/competitions/premiership.png
 11,11,0,stormers,Stormers,Stormers,1594,1594,0,assets/img/clubs/stormers.svg,URC,assets/img/competitions/urc.svg
-12,12,0,munster,Munster Rugby,Munster,1569,1569,0,assets/img/clubs/munster.png,URC,assets/img/competitions/urc.svg
-13,13,0,stade-rochelais,Stade Rochelais,Stade Rochelais,1550,1550,0,assets/img/clubs/stade-rochelais.png,TOP14,assets/img/competitions/top14.png
-14,14,0,rc-toulonnais,RC Toulon,RC Toulonnais,1547,1547,0,assets/img/clubs/rc-toulonnais.png,TOP14,assets/img/competitions/top14.png
-15,15,0,the-sharks,Sharks,The Sharks,1547,1547,0,assets/img/clubs/the-sharks.png,URC,assets/img/competitions/urc.svg
-16,16,0,stade-francais-paris,Stade Français Paris,Stade Français Paris,1544,1544,0,assets/img/clubs/stade-francais-paris.png,TOP14,assets/img/competitions/top14.png
-17,17,0,saracens,Saracens,Saracens,1536,1536,0,assets/img/clubs/saracens.svg,PREMIERSHIP,assets/img/competitions/premiership.png
+12,13,1,stade-rochelais,Stade Rochelais,Stade Rochelais,1563,1550,13,assets/img/clubs/stade-rochelais.png,TOP14,assets/img/competitions/top14.png
+13,15,2,the-sharks,Sharks,The Sharks,1558,1547,11,assets/img/clubs/the-sharks.png,URC,assets/img/competitions/urc.svg
+14,12,-2,munster,Munster Rugby,Munster,1556,1569,-13,assets/img/clubs/munster.png,URC,assets/img/competitions/urc.svg
+15,17,2,saracens,Saracens,Saracens,1549,1536,13,assets/img/clubs/saracens.svg,PREMIERSHIP,assets/img/competitions/premiership.png
+16,14,-2,rc-toulonnais,RC Toulon,RC Toulonnais,1547,1547,0,assets/img/clubs/rc-toulonnais.png,TOP14,assets/img/competitions/top14.png
+17,20,3,racing-metro-92,Racing 92,Racing Métro 92,1542,1529,13,assets/img/clubs/racing-metro-92.png,TOP14,assets/img/competitions/top14.png
 18,19,1,ulster,Ulster Rugby,Ulster,1531,1531,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
-19,20,1,racing-metro-92,Racing 92,Racing Métro 92,1529,1529,0,assets/img/clubs/racing-metro-92.png,TOP14,assets/img/competitions/top14.png
-20,21,1,exeter-chiefs,Exeter Chiefs,Exeter Chiefs,1527,1527,0,assets/img/clubs/exeter-chiefs.png,PREMIERSHIP,assets/img/competitions/premiership.png
-21,18,-3,bristol-bears,Bristol Bears,Bristol Bears,1517,1535,-18,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
-22,24,2,gloucester,Gloucester Rugby,Gloucester,1515,1497,18,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
-23,22,-1,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1511,1511,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
-24,23,-1,connacht,Connacht Rugby,Connacht,1507,1507,0,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
+19,16,-3,stade-francais-paris,Stade Français Paris,Stade Français Paris,1526,1544,-18,assets/img/clubs/stade-francais-paris.png,TOP14,assets/img/competitions/top14.png
+20,21,1,exeter-chiefs,Exeter Chiefs,Exeter Chiefs,1520,1527,-7,assets/img/clubs/exeter-chiefs.png,PREMIERSHIP,assets/img/competitions/premiership.png
+21,23,2,connacht,Connacht Rugby,Connacht,1520,1507,13,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
+22,18,-4,bristol-bears,Bristol Bears,Bristol Bears,1517,1535,-18,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
+23,22,-1,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1515,1511,4,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
+24,24,0,gloucester,Gloucester Rugby,Gloucester,1515,1497,18,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
 25,25,0,sale-sharks,Sale Sharks,Sale Sharks,1483,1483,0,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
-26,26,0,lyon-ou,LOU Rugby,Lyon OU,1473,1473,0,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
-27,27,0,benetton,Benetton Rugby,Benetton,1460,1460,0,assets/img/clubs/benetton.png,URC,assets/img/competitions/urc.svg
-28,28,0,harlequins,Harlequins,Harlequins,1448,1448,0,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
+26,26,0,lyon-ou,LOU Rugby,Lyon OU,1460,1473,-13,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
+27,28,1,harlequins,Harlequins,Harlequins,1454,1448,6,assets/img/clubs/harlequins.png,PREMIERSHIP,assets/img/competitions/premiership.png
+28,27,-1,benetton,Benetton Rugby,Benetton,1448,1460,-12,assets/img/clubs/benetton.png,URC,assets/img/competitions/urc.svg
 29,29,0,aviron-bayonnais,Aviron Bayonnais,Aviron Bayonnais,1448,1448,0,assets/img/clubs/aviron-bayonnais.png,TOP14,assets/img/competitions/top14.png
-30,30,0,lions,Lions,Lions,1444,1444,0,assets/img/clubs/lions.png,URC,assets/img/competitions/urc.svg
-31,31,0,castres-olympique,Castres Olympique,Castres Olympique,1425,1425,0,assets/img/clubs/castres-olympique.png,TOP14,assets/img/competitions/top14.png
-32,32,0,edinburgh,Edinburgh Rugby,Edinburgh,1421,1421,0,assets/img/clubs/edinburgh.svg,URC,assets/img/competitions/urc.svg
-33,33,0,cardiff-rugby,Cardiff Rugby,Cardiff Rugby,1419,1419,0,assets/img/clubs/cardiff-rugby.png,URC,assets/img/competitions/urc.svg
-34,34,0,ospreys,Ospreys,Ospreys,1382,1382,0,assets/img/clubs/ospreys.svg,URC,assets/img/competitions/urc.svg
-35,35,0,usa-perpignan,USA Perpignan,USA Perpignan,1345,1345,0,assets/img/clubs/usa-perpignan.png,TOP14,assets/img/competitions/top14.png
-36,36,0,scarlets,Scarlets,Scarlets,1320,1320,0,assets/img/clubs/scarlets.png,URC,assets/img/competitions/urc.svg
-37,37,0,dragons,Dragons RFC,Dragons,1293,1293,0,assets/img/clubs/dragons.png,URC,assets/img/competitions/urc.svg
-38,38,0,rc-vannes,RC Vannes,RC Vannes,1256,1256,0,assets/img/clubs/rc-vannes.png,TOP14,assets/img/competitions/top14.png
+30,31,1,castres-olympique,Castres Olympique,Castres Olympique,1443,1425,18,assets/img/clubs/castres-olympique.png,TOP14,assets/img/competitions/top14.png
+31,30,-1,lions,Lions,Lions,1433,1444,-11,assets/img/clubs/lions.png,URC,assets/img/competitions/urc.svg
+32,32,0,edinburgh,Edinburgh Rugby,Edinburgh,1433,1421,12,assets/img/clubs/edinburgh.svg,URC,assets/img/competitions/urc.svg
+33,33,0,cardiff-rugby,Cardiff Rugby,Cardiff Rugby,1428,1419,9,assets/img/clubs/cardiff-rugby.png,URC,assets/img/competitions/urc.svg
+34,34,0,ospreys,Ospreys,Ospreys,1373,1382,-9,assets/img/clubs/ospreys.svg,URC,assets/img/competitions/urc.svg
+35,35,0,usa-perpignan,USA Perpignan,USA Perpignan,1343,1345,-2,assets/img/clubs/usa-perpignan.png,TOP14,assets/img/competitions/top14.png
+36,36,0,scarlets,Scarlets,Scarlets,1334,1320,14,assets/img/clubs/scarlets.png,URC,assets/img/competitions/urc.svg
+37,37,0,dragons,Dragons RFC,Dragons,1279,1293,-14,assets/img/clubs/dragons.png,URC,assets/img/competitions/urc.svg
+38,38,0,rc-vannes,RC Vannes,RC Vannes,1252,1256,-4,assets/img/clubs/rc-vannes.png,TOP14,assets/img/competitions/top14.png
 39,39,0,cheetahs,Cheetahs,Cheetahs,1218,1218,0,assets/img/clubs/cheetahs.png,INVITED,assets/img/competitions/invited.svg
 40,40,0,black-lion,Black Lion,Black Lion,1191,1191,0,assets/img/clubs/black-lion.svg,INVITED,assets/img/competitions/invited.svg
-41,41,0,newcastle-red-bulls,Newcastle Red Bulls,Newcastle Red Bulls,1179,1179,0,assets/img/clubs/newcastle-red-bulls.png,PREMIERSHIP,assets/img/competitions/premiership.png
-42,42,0,zebre,Zebre Parma,Zebre,1148,1148,0,assets/img/clubs/zebre.svg,URC,assets/img/competitions/urc.svg
+41,41,0,newcastle-red-bulls,Newcastle Red Bulls,Newcastle Red Bulls,1173,1179,-6,assets/img/clubs/newcastle-red-bulls.png,PREMIERSHIP,assets/img/competitions/premiership.png
+42,42,0,zebre,Zebre Parma,Zebre,1146,1148,-2,assets/img/clubs/zebre.svg,URC,assets/img/competitions/urc.svg

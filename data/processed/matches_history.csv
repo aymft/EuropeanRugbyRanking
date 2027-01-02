@@ -269,3 +269,17 @@ lnr_top14,TOP14,j13,11909,stade-toulousain,rc-toulonnais,Stade Toulousain,RC Tou
 urc_graphql,URC,urc_weekend_2026-12-27,292645,munster,leinster,Munster,Leinster,Munster Rugby,Leinster Rugby,home,24,7,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_8,294947,harlequins,northampton-saints,Harlequins,Northampton Saints,Harlequins,Northampton Saints,home,35,40,finished,
 premiership_rugbyviz,PREMIERSHIP,premiership_round_9,294948,gloucester,bristol-bears,Gloucester,Bristol Bears,Gloucester Rugby,Bristol Bears,home,34,5,finished,
+lnr_top14,TOP14,j14,11913,stade-rochelais,section-paloise,Stade Rochelais,Section Paloise,Stade Rochelais,Section Paloise,home,34,31,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11913-la-rochelle-pau
+lnr_top14,TOP14,j14,11914,lyon-ou,racing-metro-92,Lyon OU,Racing Métro 92,LOU Rugby,Racing 92,home,16,20,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11914-lyon-racing-92
+lnr_top14,TOP14,j14,11911,union-bordeaux-begles,usa-perpignan,Union Bordeaux Bègles,USA Perpignan,Union Bordeaux-Bègles,USA Perpignan,home,40,25,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11911-bordeaux-begles-perpignan
+lnr_top14,TOP14,j14,11915,stade-francais-paris,castres-olympique,Stade Français Paris,Castres Olympique,Stade Français Paris,Castres Olympique,home,19,22,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11915-paris-castres
+lnr_top14,TOP14,j14,11912,asm-clermont-auvergne,rc-vannes,ASM Clermont Auvergne,RC Vannes,ASM Clermont,RC Vannes,home,34,32,finished,https://top14.lnr.fr/feuille-de-match/2026-2027/j14/11912-clermont-vannes
+urc_graphql,URC,urc_weekend_2027-01-02,292646,the-sharks,lions,The Sharks,Lions,Sharks,Lions,home,38,21,finished,
+urc_graphql,URC,urc_weekend_2027-01-02,292647,zebre,glasgow,Zebre,Glasgow,Zebre Parma,Glasgow Warriors,home,10,15,finished,
+urc_graphql,URC,urc_weekend_2027-01-02,292648,scarlets,dragons,Scarlets,Dragons,Scarlets,Dragons RFC,home,50,10,finished,
+urc_graphql,URC,urc_weekend_2027-01-02,292649,connacht,munster,Connacht,Munster,Connacht Rugby,Munster Rugby,home,31,27,finished,
+urc_graphql,URC,urc_weekend_2027-01-02,292650,edinburgh,benetton,Edinburgh,Benetton,Edinburgh Rugby,Benetton Rugby,home,14,5,finished,
+urc_graphql,URC,urc_weekend_2027-01-02,292651,cardiff-rugby,ospreys,Cardiff Rugby,Ospreys,Cardiff Rugby,Ospreys,home,28,21,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_9,294949,saracens,bath-rugby,Saracens,Bath Rugby,Saracens,Bath Rugby,home,40,31,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_9,294950,leicester-tigers,exeter-chiefs,Leicester Tigers,Exeter Chiefs,Leicester Tigers,Exeter Chiefs,home,24,17,finished,
+premiership_rugbyviz,PREMIERSHIP,premiership_round_9,294951,newcastle-red-bulls,harlequins,Newcastle Red Bulls,Harlequins,Newcastle Red Bulls,Harlequins,home,19,31,finished,
