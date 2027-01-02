@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:29:39+00:00",
+  "generated_at": "2027-01-02T01:29:20+00:00",
   "refresh_seconds": 120,
   "source_refresh_seconds": 300,
   "timezone": "Europe/Paris",
@@ -313,20 +313,20 @@
           "competition": "PREMIERSHIP",
           "source": "premiership_rugbyviz",
           "id": "294948",
-          "status": "first half",
-          "raw_status": "first half",
+          "status": "finished",
+          "raw_status": "result",
           "round": "9",
           "kickoff_utc": "2027-01-01T19:45:00+00:00",
           "kickoff_display": "",
-          "minute": 8,
+          "minute": 82,
           "venue": "Kingsholm Stadium",
           "match_url": "",
           "home_club_id": "gloucester",
           "away_club_id": "bristol-bears",
           "home_team": "Gloucester Rugby",
           "away_team": "Bristol Bears",
-          "home_score": null,
-          "away_score": null
+          "home_score": 34,
+          "away_score": 5
         },
         {
           "competition": "PREMIERSHIP",

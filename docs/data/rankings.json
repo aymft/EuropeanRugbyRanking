@@ -239,22 +239,8 @@
   },
   {
     "rank": 18,
-    "previous_rank": 18,
-    "rank_change": 0,
-    "club_id": "bristol-bears",
-    "team": "Bristol Bears",
-    "model_name": "Bristol Bears",
-    "points": 1535,
-    "previous_points": 1535,
-    "points_change": 0,
-    "logo": "assets/img/clubs/bristol-bears.png",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
-  },
-  {
-    "rank": 19,
     "previous_rank": 19,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "ulster",
     "team": "Ulster Rugby",
     "model_name": "Ulster",
@@ -266,9 +252,9 @@
     "league_logo": "assets/img/competitions/urc.svg"
   },
   {
-    "rank": 20,
+    "rank": 19,
     "previous_rank": 20,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "racing-metro-92",
     "team": "Racing 92",
     "model_name": "Racing Métro 92",
@@ -280,9 +266,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 21,
+    "rank": 20,
     "previous_rank": 21,
-    "rank_change": 0,
+    "rank_change": 1,
     "club_id": "exeter-chiefs",
     "team": "Exeter Chiefs",
     "model_name": "Exeter Chiefs",
@@ -294,9 +280,37 @@
     "league_logo": "assets/img/competitions/premiership.png"
   },
   {
+    "rank": 21,
+    "previous_rank": 18,
+    "rank_change": -3,
+    "club_id": "bristol-bears",
+    "team": "Bristol Bears",
+    "model_name": "Bristol Bears",
+    "points": 1517,
+    "previous_points": 1535,
+    "points_change": -18,
+    "logo": "assets/img/clubs/bristol-bears.png",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
     "rank": 22,
+    "previous_rank": 24,
+    "rank_change": 2,
+    "club_id": "gloucester",
+    "team": "Gloucester Rugby",
+    "model_name": "Gloucester",
+    "points": 1515,
+    "previous_points": 1497,
+    "points_change": 18,
+    "logo": "assets/img/clubs/gloucester.png",
+    "league": "PREMIERSHIP",
+    "league_logo": "assets/img/competitions/premiership.png"
+  },
+  {
+    "rank": 23,
     "previous_rank": 22,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "asm-clermont-auvergne",
     "team": "ASM Clermont",
     "model_name": "ASM Clermont Auvergne",
@@ -308,9 +322,9 @@
     "league_logo": "assets/img/competitions/top14.png"
   },
   {
-    "rank": 23,
+    "rank": 24,
     "previous_rank": 23,
-    "rank_change": 0,
+    "rank_change": -1,
     "club_id": "connacht",
     "team": "Connacht Rugby",
     "model_name": "Connacht",
@@ -320,20 +334,6 @@
     "logo": "assets/img/clubs/connacht.png",
     "league": "URC",
     "league_logo": "assets/img/competitions/urc.svg"
-  },
-  {
-    "rank": 24,
-    "previous_rank": 24,
-    "rank_change": 0,
-    "club_id": "gloucester",
-    "team": "Gloucester Rugby",
-    "model_name": "Gloucester",
-    "points": 1497,
-    "previous_points": 1497,
-    "points_change": 0,
-    "logo": "assets/img/clubs/gloucester.png",
-    "league": "PREMIERSHIP",
-    "league_logo": "assets/img/competitions/premiership.png"
   },
   {
     "rank": 25,

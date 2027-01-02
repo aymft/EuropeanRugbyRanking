@@ -16,13 +16,13 @@ rank,previous_rank,rank_change,club_id,team,model_name,points,previous_points,po
 15,15,0,the-sharks,Sharks,The Sharks,1547,1547,0,assets/img/clubs/the-sharks.png,URC,assets/img/competitions/urc.svg
 16,16,0,stade-francais-paris,Stade Français Paris,Stade Français Paris,1544,1544,0,assets/img/clubs/stade-francais-paris.png,TOP14,assets/img/competitions/top14.png
 17,17,0,saracens,Saracens,Saracens,1536,1536,0,assets/img/clubs/saracens.svg,PREMIERSHIP,assets/img/competitions/premiership.png
-18,18,0,bristol-bears,Bristol Bears,Bristol Bears,1535,1535,0,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
-19,19,0,ulster,Ulster Rugby,Ulster,1531,1531,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
-20,20,0,racing-metro-92,Racing 92,Racing Métro 92,1529,1529,0,assets/img/clubs/racing-metro-92.png,TOP14,assets/img/competitions/top14.png
-21,21,0,exeter-chiefs,Exeter Chiefs,Exeter Chiefs,1527,1527,0,assets/img/clubs/exeter-chiefs.png,PREMIERSHIP,assets/img/competitions/premiership.png
-22,22,0,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1511,1511,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
-23,23,0,connacht,Connacht Rugby,Connacht,1507,1507,0,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
-24,24,0,gloucester,Gloucester Rugby,Gloucester,1497,1497,0,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
+18,19,1,ulster,Ulster Rugby,Ulster,1531,1531,0,assets/img/clubs/ulster.png,URC,assets/img/competitions/urc.svg
+19,20,1,racing-metro-92,Racing 92,Racing Métro 92,1529,1529,0,assets/img/clubs/racing-metro-92.png,TOP14,assets/img/competitions/top14.png
+20,21,1,exeter-chiefs,Exeter Chiefs,Exeter Chiefs,1527,1527,0,assets/img/clubs/exeter-chiefs.png,PREMIERSHIP,assets/img/competitions/premiership.png
+21,18,-3,bristol-bears,Bristol Bears,Bristol Bears,1517,1535,-18,assets/img/clubs/bristol-bears.png,PREMIERSHIP,assets/img/competitions/premiership.png
+22,24,2,gloucester,Gloucester Rugby,Gloucester,1515,1497,18,assets/img/clubs/gloucester.png,PREMIERSHIP,assets/img/competitions/premiership.png
+23,22,-1,asm-clermont-auvergne,ASM Clermont,ASM Clermont Auvergne,1511,1511,0,assets/img/clubs/asm-clermont-auvergne.png,TOP14,assets/img/competitions/top14.png
+24,23,-1,connacht,Connacht Rugby,Connacht,1507,1507,0,assets/img/clubs/connacht.png,URC,assets/img/competitions/urc.svg
 25,25,0,sale-sharks,Sale Sharks,Sale Sharks,1483,1483,0,assets/img/clubs/sale-sharks.svg,PREMIERSHIP,assets/img/competitions/premiership.png
 26,26,0,lyon-ou,LOU Rugby,Lyon OU,1473,1473,0,assets/img/clubs/lyon-ou.png,TOP14,assets/img/competitions/top14.png
 27,27,0,benetton,Benetton Rugby,Benetton,1460,1460,0,assets/img/clubs/benetton.png,URC,assets/img/competitions/urc.svg
